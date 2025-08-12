@@ -40,4 +40,4 @@ By contributing, you confirm that all code you submit is licensed under the **BS
 
 ## 📜 License
 Velto is licensed under the **BSD 3-Clause License**.  
-See the [LICENSE](../../blob/main/LICENSE) file for full terms.
+See the [LICENSE](https://github.com/aven0xx/Velto/blob/main/LICENSE) file for full terms.
