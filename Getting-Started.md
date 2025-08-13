@@ -35,9 +35,3 @@
 
 - **Alpha Stage Warning**  
   As Velto is still in Alpha, commands, features, and APIs may change without prior notice.
-
----
-
-## 🔗 Links
-- [Releases](../../releases)  
-- [License](LICENSE)
