@@ -39,7 +39,5 @@
 ---
 
 ## 🔗 Links
-
-- [Main README](README.md)  
 - [Releases](../../releases)  
 - [License](LICENSE)
