@@ -1,10 +1,15 @@
-
 # Welcome to the Velto Wiki
 
 > **⚠ Alpha Notice:** Velto is in active development. While stable enough for production use, it is still evolving. Some features are incomplete or experimental.
 
 Velto is a **lightweight core plugin** for Minecraft servers, built with the help of AI and improved over time to meet the needs of server owners.  
-It provides essential commands, a flexible messaging system, and modern code architecture to make extending and customizing it easy.
+It is **not** intended to be a “full core” with 300+ commands like Essentials, CMI, or EternalCore — those plugins already do that extremely well.  
+Instead, Velto is for servers that want:
+- A **minimal, plug-and-play base** with essential commands.
+- The ability to **fill in missing features** using other plugins.
+- Smooth integration with plugins that handle **cross-server data synchronization** (economy, homes, warps, etc.) without interference.
+
+Because Velto avoids touching systems like economy or homes/TPA, it will not conflict with or disrupt existing setups.
 
 ---
 
