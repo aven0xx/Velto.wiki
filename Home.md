@@ -32,7 +32,7 @@ Velto comes in two builds to ensure the best experience for different server typ
 ---
 
 ## 📥 Downloads
-Get the latest builds from the **[Releases section](../../releases)**.  
+Get the latest builds from the **[Releases section](https://github.com/aven0xx/Velto/releases)**.  
 Each release clearly indicates whether it’s a `-paper` or `-bukkit` build.
 
 ---
